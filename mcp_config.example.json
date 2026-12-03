@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "amd-vivado": {
+      "command": "D:\\AMDRoss\\vivado-mcp-server-windows-amd64-2026.9.1.exe",
+      "args": [
+        "--stdio",
+        "--state-dir=D:/AMDRoss/mcp-state",
+        "--vivado-path=C:\\Xilinx\\Vivado\\2023.1\\bin\\vivado.bat"
+      ],
+      "env": {
+        "VIVADO_PATH": "C:\\Xilinx\\Vivado\\2023.1\\bin\\vivado.bat"
+      }
+    },
+    "amd-doc-search": {
+      "url": "https://ross.amd.com/mcp/doc-search"
+    }
+  }
+}

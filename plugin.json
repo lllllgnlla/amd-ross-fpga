@@ -1,0 +1,14 @@
+{
+  "name": "amd-ross-fpga",
+  "displayName": "AMD Ross FPGA Workflow (EP04)",
+  "version": "2026.9.1",
+  "description": "Complete AMD Ross FPGA engineering bundle: EP04 workflow rules (with personal RTL naming/FSM standards and legacy project protection), 49 official AMD skills (Vivado, Hardware Debug, Vitis HLS, Segmented Configuration, Vitis AI/AIE), and 2 Vitis AI worker subagents.",
+  "logo": "assets/logo.png",
+  "homepage": "https://github.com/lllllgnlla/amd-ross-fpga",
+  "repository": "https://github.com/lllllgnlla/amd-ross-fpga",
+  "suggestedPrompts": [
+    "按 EP04 规范只读检查当前 Vivado 工程的器件、时钟、复位和源文件状态",
+    "使用 vivado-rtl-lint 或 hls-architect 检查并优化当前 FPGA / HLS 设计",
+    "按 EP04 规范新建一个 Vivado FPGA 工程并初始化 00_env 与 AGENTS.md"
+  ]
+}
